@@ -1,0 +1,15 @@
+{
+  "name": "marketplace",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Marketplace monorepo for landing pages, partner mocks, experiments, and shared marketplace-specific packages.",
+  "workspaces": [
+    "apps/*",
+    "apps/partner-experiences/*",
+    "apps/product-experiments/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "list:apps": "find apps -maxdepth 3 -name README.md | sort"
+  }
+}
