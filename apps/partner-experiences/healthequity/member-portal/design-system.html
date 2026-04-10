@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Member Portal Design System</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="ds-page">
+      <header class="ds-header">
+        <div>
+          <p class="eyebrow">Marketplace · Healthequity</p>
+          <h1>Member Portal Design System</h1>
+          <p class="hero-copy">A first-pass token set and reusable UI patterns derived from the saved member portal page.</p>
+        </div>
+        <a class="text-link" href="./index.html">← Back to portal recreation</a>
+      </header>
+
+      <section class="panel">
+        <p class="eyebrow">Color tokens</p>
+        <div class="swatch-grid">
+          <div class="swatch"><span class="swatch-chip" style="background:#592c82"></span><strong>Brand Plum</strong><small>#592C82</small></div>
+          <div class="swatch"><span class="swatch-chip" style="background:#007bad"></span><strong>Action Teal</strong><small>#007BAD</small></div>
+          <div class="swatch"><span class="swatch-chip" style="background:#2f426c"></span><strong>Deep Blue</strong><small>#2F426C</small></div>
+          <div class="swatch"><span class="swatch-chip" style="background:#0059d6"></span><strong>Link Blue</strong><small>#0059D6</small></div>
+          <div class="swatch"><span class="swatch-chip" style="background:#fafafa"></span><strong>Surface Soft</strong><small>#FAFAFA</small></div>
+          <div class="swatch"><span class="swatch-chip" style="background:#eeeeee"></span><strong>Surface Subtle</strong><small>#EEEEEE</small></div>
+          <div class="swatch"><span class="swatch-chip" style="background:#323232"></span><strong>Primary Text</strong><small>#323232</small></div>
+          <div class="swatch"><span class="swatch-chip" style="background:#0a8852"></span><strong>Success</strong><small>#0A8852</small></div>
+        </div>
+      </section>
+
+      <div class="ds-grid">
+        <section class="panel">
+          <p class="eyebrow">Typography</p>
+          <div class="type-stack">
+            <div>
+              <span class="type-label">Display / Page title</span>
+              <h1 class="type-sample type-sample--xl">Member Portal</h1>
+            </div>
+            <div>
+              <span class="type-label">Section heading</span>
+              <h2 class="type-sample type-sample--lg">Recent transactions</h2>
+            </div>
+            <div>
+              <span class="type-label">Body</span>
+              <p class="type-sample">Lato, Arial, sans-serif with calm gray copy and strong numeric emphasis.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="panel">
+          <p class="eyebrow">Spacing & radius</p>
+          <div class="token-list">
+            <div><strong>Spacing:</strong> 4, 8, 12, 16, 24, 32px</div>
+            <div><strong>Radius:</strong> 10, 14, 18, 24px</div>
+            <div><strong>Shadow:</strong> soft card elevation with minimal contrast</div>
+            <div><strong>Border:</strong> 1px neutral outline for panels and account tiles</div>
+          </div>
+        </section>
+      </div>
+
+      <section class="panel">
+        <p class="eyebrow">Component patterns</p>
+        <div class="component-preview-grid">
+          <div class="mini-card">
+            <span class="card-label">Account card</span>
+            <h3>Health Savings Account</h3>
+            <p>$3,087.22 available to spend</p>
+          </div>
+          <div class="mini-card">
+            <span class="card-label">Primary action</span>
+            <button class="action-chip action-chip--primary" type="button">Contribute</button>
+          </div>
+          <div class="mini-card">
+            <span class="card-label">Status pill</span>
+            <span class="pill pill--success">Completed</span>
+          </div>
+          <div class="mini-card">
+            <span class="card-label">Insight tile</span>
+            <h3>$11.74</h3>
+            <p>Interest for Mar-26</p>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

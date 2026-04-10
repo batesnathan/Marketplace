@@ -10,6 +10,7 @@
     "packages/*"
   ],
   "scripts": {
-    "list:apps": "find apps -maxdepth 3 -name README.md | sort"
+    "list:apps": "find apps -maxdepth 3 -name README.md | sort",
+    "serve:member-portal": "python3 -m http.server 4173 --directory apps/partner-experiences/healthequity/member-portal"
   }
 }

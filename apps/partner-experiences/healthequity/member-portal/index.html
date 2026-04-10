@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Member Portal Recreation</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="portal-header">
+      <div class="brand-lockup">
+        <div class="brand-mark">HE</div>
+        <div>
+          <p class="eyebrow">Marketplace · Partner Experience</p>
+          <h1 class="brand-title">Member Portal Recreation</h1>
+        </div>
+      </div>
+
+      <nav class="header-nav" aria-label="Member portal navigation">
+        <a href="#overview">Home</a>
+        <a href="#transactions">Messages</a>
+        <a href="#resources">Support</a>
+      </nav>
+
+      <div class="profile-pill">
+        <div>
+          <strong>Nathan Bates</strong>
+          <span>Member #28639388</span>
+        </div>
+        <div class="avatar">NB</div>
+      </div>
+    </header>
+
+    <main class="portal-page">
+      <button class="mobile-sidebar-toggle" type="button" aria-expanded="false" aria-controls="accountSidebar">
+        Toggle accounts
+      </button>
+
+      <div class="portal-shell" id="portalShell">
+        <aside class="account-sidebar" id="accountSidebar">
+          <section class="sidebar-section">
+            <p class="sidebar-label">Sponsored Accounts</p>
+            <a class="sidebar-link" href="#">HealthEquity Inc</a>
+          </section>
+
+          <section class="sidebar-section">
+            <p class="sidebar-label">Accounts</p>
+            <div class="account-list">
+              <button class="account-card is-active" type="button" data-account="hsa">
+                <span class="account-card__title">Health Savings Account</span>
+                <span class="account-card__amount">$3,087.22</span>
+                <span class="account-card__meta">Available to spend · $1,012.48 invested</span>
+              </button>
+
+              <button class="account-card" type="button" data-account="dcfsa-2025">
+                <span class="account-card__title">Dependent Care FSA 2025</span>
+                <span class="account-card__amount">$0.00</span>
+                <span class="account-card__meta">Claim it by 04/30/2026</span>
+              </button>
+
+              <button class="account-card" type="button" data-account="dcfsa-2026">
+                <span class="account-card__title">Dependent Care FSA 2026</span>
+                <span class="account-card__amount">$348.02</span>
+                <span class="account-card__meta">Use from 01/01/2026 to 03/15/2027</span>
+              </button>
+
+              <button class="account-card" type="button" data-account="transit">
+                <span class="account-card__title">Transit</span>
+                <span class="account-card__amount">Order card</span>
+                <span class="account-card__meta">Order by 04/10 @ 08:59 PM PDT</span>
+              </button>
+
+              <button class="account-card" type="button" data-account="wellness">
+                <span class="account-card__title">Movement Money Full Time 2026</span>
+                <span class="account-card__amount">$240.00</span>
+                <span class="account-card__meta">Use from 01/01/2026 to 12/15/2026</span>
+              </button>
+            </div>
+          </section>
+
+          <section class="sidebar-section">
+            <p class="sidebar-label">Historical Accounts</p>
+            <a class="sidebar-link" href="#">Movement Money Full Time 2025</a>
+          </section>
+        </aside>
+
+        <section class="portal-content">
+          <section class="hero-card" id="overview">
+            <div>
+              <p class="eyebrow">Account overview</p>
+              <h2 data-field="title">Health Savings Account</h2>
+              <p class="hero-copy" data-field="summary">
+                A responsive recreation of the Healthequity member portal using page-based tokens and layout patterns.
+              </p>
+            </div>
+
+            <div class="hero-balance">
+              <span>Total available to spend</span>
+              <strong data-field="balance">$3,087.22</strong>
+              <small data-field="note">Invested: $1,012.48</small>
+            </div>
+          </section>
+
+          <section class="action-row" aria-label="Quick actions">
+            <button class="action-chip action-chip--primary" type="button">Contribute</button>
+            <button class="action-chip" type="button">Reimburse Me</button>
+            <button class="action-chip" type="button">Pay Provider</button>
+            <button class="action-chip" type="button">Manage Cards</button>
+            <button class="action-chip" type="button">Manage Investments</button>
+          </section>
+
+          <div class="content-grid">
+            <div class="content-main">
+              <section class="card-grid">
+                <article class="info-card">
+                  <p class="card-label">Contributions YTD</p>
+                  <h3>$1,840.00</h3>
+                  <span class="trend trend--positive">+12% vs last quarter</span>
+                </article>
+                <article class="info-card">
+                  <p class="card-label">Distributions YTD</p>
+                  <h3>$642.19</h3>
+                  <span class="trend">3 reimbursements pending</span>
+                </article>
+                <article class="info-card">
+                  <p class="card-label">Interest for Mar-26</p>
+                  <h3>$11.74</h3>
+                  <span class="trend">Qualified Medical Expenses ready</span>
+                </article>
+              </section>
+
+              <section class="panel" id="transactions">
+                <div class="panel-heading">
+                  <div>
+                    <p class="eyebrow">Balances</p>
+                    <h3>Recent transactions</h3>
+                  </div>
+                  <a href="#">View all</a>
+                </div>
+
+                <div class="table-wrap">
+                  <table>
+                    <thead>
+                      <tr>
+                        <th>Transaction</th>
+                        <th>Date</th>
+                        <th>Type</th>
+                        <th>Amount</th>
+                        <th>Status</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td>Employee Contribution (2026)</td>
+                        <td>04/08/2026</td>
+                        <td>Completed</td>
+                        <td>+$240.00</td>
+                        <td><span class="pill pill--success">Completed</span></td>
+                      </tr>
+                      <tr>
+                        <td>Pay Provider Claim</td>
+                        <td>04/05/2026</td>
+                        <td>Pending</td>
+                        <td>-$85.32</td>
+                        <td><span class="pill pill--warning">Pending</span></td>
+                      </tr>
+                      <tr>
+                        <td>Qualified Medical Expenses</td>
+                        <td>03/28/2026</td>
+                        <td>Completed</td>
+                        <td>-$41.20</td>
+                        <td><span class="pill pill--success">Completed</span></td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </section>
+            </div>
+
+            <aside class="content-side">
+              <section class="panel promo-panel">
+                <p class="eyebrow">My tasks</p>
+                <h3>Complete My HealthEquity Profile</h3>
+                <ul class="task-list">
+                  <li>Add a bank account</li>
+                  <li>Activate my account cards</li>
+                  <li>Add family members</li>
+                </ul>
+                <button class="action-chip action-chip--primary" type="button">Get started</button>
+              </section>
+
+              <section class="panel" id="resources">
+                <p class="eyebrow">Resources</p>
+                <h3>Manage account</h3>
+                <div class="resource-list">
+                  <a href="#">Medical Journal</a>
+                  <a href="#">Receipts &amp; Documentation</a>
+                  <a href="#">Tax Forms &amp; Statements</a>
+                  <a href="#">Interest Rates</a>
+                  <a href="#">HSA Store</a>
+                </div>
+              </section>
+
+              <section class="panel ds-link-panel">
+                <p class="eyebrow">Derived design system</p>
+                <h3>Portal UI tokens</h3>
+                <p>Explore the first-pass color, type, spacing, and component primitives extracted from this page.</p>
+                <a class="text-link" href="./design-system.html">Open design system view →</a>
+              </section>
+            </aside>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
