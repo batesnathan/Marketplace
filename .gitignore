@@ -1,0 +1,8 @@
+node_modules/
+dist/
+build/
+.storybook/
+coverage/
+.env
+.env.*
+.DS_Store
