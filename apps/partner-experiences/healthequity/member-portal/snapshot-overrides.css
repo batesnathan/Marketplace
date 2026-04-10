@@ -1,0 +1,65 @@
+/* Local overrides to restore bundled snapshot assets and close the visual gap caused by blocked cross-origin resources. */
+
+[class^="t-"],
+[class*=" t-"] {
+  font-family: FontAwesome !important;
+  font-style: normal !important;
+}
+
+.t-home::before { content: "\f015"; }
+.t-envelope::before { content: "\f0e0"; }
+.t-headset::before { content: "\f1cd"; }
+.t-logout::before { content: "\f08b"; }
+.t-reimbursement::before { content: "\f0d6"; }
+.t-payments::before,
+.t-credit-cards::before { content: "\f09d"; }
+.t-expenses::before,
+.t-ledger::before { content: "\f15c"; }
+.t-contribute::before { content: "\f067"; }
+.t-piggy-bank::before { content: "\f19c"; }
+.t-investments::before { content: "\f201"; }
+.t-family::before { content: "\f0c0"; }
+.t-external-link::before { content: "\f08e"; }
+.t-chevron-right::before,
+.t-angle-right::before { content: "\f105"; }
+.t-menu::before { content: "\f0c9"; }
+
+.navbar-brand img {
+  min-width: 180px;
+}
+
+.hsa-banner {
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.hsa-banner:first-child {
+  background-image:
+    linear-gradient(90deg, rgba(31, 18, 54, 0.92) 0%, rgba(55, 28, 85, 0.84) 50%, rgba(27, 22, 39, 0.7) 100%),
+    var(--bg-desktop) !important;
+}
+
+.hsa-banner:nth-child(2) {
+  background-image:
+    linear-gradient(90deg, rgba(14, 31, 50, 0.86) 0%, rgba(30, 65, 92, 0.7) 55%, rgba(23, 41, 58, 0.68) 100%),
+    var(--bg-desktop) !important;
+}
+
+.small-banner {
+  background: #fff !important;
+}
+
+@media (max-width: 767px) {
+  .hsa-banner:first-child {
+    background-image:
+      linear-gradient(90deg, rgba(31, 18, 54, 0.92) 0%, rgba(55, 28, 85, 0.84) 50%, rgba(27, 22, 39, 0.7) 100%),
+      var(--bg-mobile) !important;
+  }
+
+  .hsa-banner:nth-child(2) {
+    background-image:
+      linear-gradient(90deg, rgba(14, 31, 50, 0.86) 0%, rgba(30, 65, 92, 0.7) 55%, rgba(23, 41, 58, 0.68) 100%),
+      var(--bg-mobile) !important;
+  }
+}
