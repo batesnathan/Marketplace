@@ -14,23 +14,35 @@
       <header class="ds-header">
         <div>
           <p class="eyebrow">Marketplace · Healthequity</p>
-          <h1>Member Portal Design System</h1>
-          <p class="hero-copy">A first-pass token set and reusable UI patterns derived from the saved member portal page.</p>
+          <h1>Cross-Page Member Portal System</h1>
+          <p class="hero-copy">
+            A shared design language derived from the HSA, dependent care, movement, transit, and parking snapshots.
+            The shell stays consistent while the account-specific modules swap in.
+          </p>
         </div>
         <a class="text-link" href="./index.html">← Back to portal recreation</a>
       </header>
 
       <section class="panel">
-        <p class="eyebrow">Color tokens</p>
+        <p class="eyebrow">System call</p>
+        <div class="token-list">
+          <div><strong>Yes — there is a design system here.</strong> Every page repeats the same brand header, account rail, action model, card structure, table styling, and manage-account panel.</div>
+          <div><strong>What changes by product:</strong> HSA adds investing and balances, dependent care adds deadlines and reimbursements, transit/parking add order flows, and movement adds receipt/benefit tracking.</div>
+          <div><strong>Best framing:</strong> one portal shell with four reusable page templates.</div>
+        </div>
+      </section>
+
+      <section class="panel">
+        <p class="eyebrow">Foundation tokens</p>
         <div class="swatch-grid">
-          <div class="swatch"><span class="swatch-chip" style="background:#592c82"></span><strong>Brand Plum</strong><small>#592C82</small></div>
-          <div class="swatch"><span class="swatch-chip" style="background:#007bad"></span><strong>Action Teal</strong><small>#007BAD</small></div>
-          <div class="swatch"><span class="swatch-chip" style="background:#2f426c"></span><strong>Deep Blue</strong><small>#2F426C</small></div>
-          <div class="swatch"><span class="swatch-chip" style="background:#0059d6"></span><strong>Link Blue</strong><small>#0059D6</small></div>
-          <div class="swatch"><span class="swatch-chip" style="background:#fafafa"></span><strong>Surface Soft</strong><small>#FAFAFA</small></div>
-          <div class="swatch"><span class="swatch-chip" style="background:#eeeeee"></span><strong>Surface Subtle</strong><small>#EEEEEE</small></div>
-          <div class="swatch"><span class="swatch-chip" style="background:#323232"></span><strong>Primary Text</strong><small>#323232</small></div>
-          <div class="swatch"><span class="swatch-chip" style="background:#0a8852"></span><strong>Success</strong><small>#0A8852</small></div>
+          <div class="swatch"><span class="swatch-chip" style="background:#592c82"></span><strong>Brand Plum</strong><small>#592C82 · primary emphasis</small></div>
+          <div class="swatch"><span class="swatch-chip" style="background:#006c7d"></span><strong>Action Teal</strong><small>#006C7D · CTA / utility</small></div>
+          <div class="swatch"><span class="swatch-chip" style="background:#007bad"></span><strong>Action Blue</strong><small>#007BAD · secondary action</small></div>
+          <div class="swatch"><span class="swatch-chip" style="background:#2f426c"></span><strong>Deep Slate</strong><small>#2F426C · numeric emphasis</small></div>
+          <div class="swatch"><span class="swatch-chip" style="background:#323232"></span><strong>Body Text</strong><small>#323232 · primary copy</small></div>
+          <div class="swatch"><span class="swatch-chip" style="background:#f4f7fb"></span><strong>Page Surface</strong><small>#F4F7FB · app background</small></div>
+          <div class="swatch"><span class="swatch-chip" style="background:#ffffff"></span><strong>Card Surface</strong><small>#FFFFFF · panels / cards</small></div>
+          <div class="swatch"><span class="swatch-chip" style="background:#0a8852"></span><strong>Success</strong><small>#0A8852 · positive status</small></div>
         </div>
       </section>
 
@@ -44,49 +56,110 @@
             </div>
             <div>
               <span class="type-label">Section heading</span>
-              <h2 class="type-sample type-sample--lg">Recent transactions</h2>
+              <h2 class="type-sample type-sample--lg">Recent activity</h2>
             </div>
             <div>
               <span class="type-label">Body</span>
-              <p class="type-sample">Lato, Arial, sans-serif with calm gray copy and strong numeric emphasis.</p>
+              <p class="type-sample">Lato, Arial, sans-serif with muted helper copy and bold numeric/value emphasis.</p>
             </div>
           </div>
         </section>
 
         <section class="panel">
-          <p class="eyebrow">Spacing & radius</p>
+          <p class="eyebrow">Layout rules</p>
           <div class="token-list">
-            <div><strong>Spacing:</strong> 4, 8, 12, 16, 24, 32px</div>
-            <div><strong>Radius:</strong> 10, 14, 18, 24px</div>
-            <div><strong>Shadow:</strong> soft card elevation with minimal contrast</div>
-            <div><strong>Border:</strong> 1px neutral outline for panels and account tiles</div>
+            <div><strong>Shell:</strong> top utility header + left account rail + stacked content panels</div>
+            <div><strong>Spacing:</strong> 4, 8, 12, 16, 24, 32px rhythm</div>
+            <div><strong>Radius:</strong> 10–18px soft corners across cards and tiles</div>
+            <div><strong>Elevation:</strong> light card shadow with subtle neutral border</div>
           </div>
         </section>
       </div>
 
       <section class="panel">
-        <p class="eyebrow">Component patterns</p>
+        <p class="eyebrow">Page families from the snapshots</p>
         <div class="component-preview-grid">
           <div class="mini-card">
-            <span class="card-label">Account card</span>
-            <h3>Health Savings Account</h3>
-            <p>$3,087.22 available to spend</p>
+            <span class="card-label">HSA dashboard</span>
+            <h3>Balances + investments</h3>
+            <p>Large balance summaries, quick actions, recent transactions, investment modules, and resource links.</p>
           </div>
           <div class="mini-card">
-            <span class="card-label">Primary action</span>
-            <button class="action-chip action-chip--primary" type="button">Contribute</button>
+            <span class="card-label">Dependent care</span>
+            <h3>Claims + deadline tracking</h3>
+            <p>Available balance, election amount, spend-it-by / claim-it-by dates, reimbursements, and recent activity.</p>
           </div>
           <div class="mini-card">
-            <span class="card-label">Status pill</span>
-            <span class="pill pill--success">Completed</span>
+            <span class="card-label">Transit / parking</span>
+            <h3>Order-based template</h3>
+            <p>Order CTAs, monthly order history, shared commuter balances, and empty-state activity messaging.</p>
           </div>
           <div class="mini-card">
-            <span class="card-label">Insight tile</span>
-            <h3>$11.74</h3>
-            <p>Interest for Mar-26</p>
+            <span class="card-label">Movement / ESP</span>
+            <h3>Benefit reimbursement template</h3>
+            <p>Benefit amount, claim deadline, submit receipt flow, reimburse-me CTA, and recent activity log.</p>
           </div>
         </div>
       </section>
+
+      <section class="panel">
+        <p class="eyebrow">Reusable components</p>
+        <div class="component-preview-grid">
+          <div class="mini-card">
+            <span class="card-label">Global shell</span>
+            <h3>Header + utility nav</h3>
+            <p>Brand logo, Home, Messages, Support, Logout, and member profile summary.</p>
+          </div>
+          <div class="mini-card">
+            <span class="card-label">Navigation</span>
+            <h3>Account rail</h3>
+            <p>Sponsored and historical account tiles with clear active state, amount, and metadata.</p>
+          </div>
+          <div class="mini-card">
+            <span class="card-label">Actions</span>
+            <h3>Command chips</h3>
+            <p>Reusable actions like <em>Reimburse Me</em>, <em>Pay Provider</em>, <em>Contribute</em>, and <em>Place Order</em>.</p>
+          </div>
+          <div class="mini-card">
+            <span class="card-label">Data display</span>
+            <h3>Metric + table cards</h3>
+            <p>Balance tiles, due-date summaries, recent transactions, recent activity, and no-data states.</p>
+          </div>
+          <div class="mini-card">
+            <span class="card-label">Resources</span>
+            <h3>Manage account panel</h3>
+            <p>Grouped utility links like account details, cards, dependents, claims, and profile completion.</p>
+          </div>
+          <div class="mini-card">
+            <span class="card-label">Promo</span>
+            <h3>Mobile app / marketplace banner</h3>
+            <p>Cross-sell and support cards reuse the same surface, radius, and hierarchy treatment.</p>
+          </div>
+        </div>
+      </section>
+
+      <div class="ds-grid">
+        <section class="panel">
+          <p class="eyebrow">Suggested component set</p>
+          <div class="token-list">
+            <div><strong>`PortalShell`</strong> — header, responsive nav, main container</div>
+            <div><strong>`AccountRail`</strong> — grouped account selector with active state</div>
+            <div><strong>`SummaryCard`</strong> — balance / date / benefit metric card</div>
+            <div><strong>`ActivityTable`</strong> — transactions, reimbursements, orders, or empty states</div>
+            <div><strong>`ManageAccountPanel`</strong> — categorized resource links</div>
+          </div>
+        </section>
+
+        <section class="panel">
+          <p class="eyebrow">NextGen mapping</p>
+          <div class="token-list">
+            <div><strong>Primitive tokens:</strong> `color.brand.primary`, `color.action.primary`, `space.1-8`, `radius.sm-lg`, `shadow.card`</div>
+            <div><strong>Semantic tokens:</strong> `surface.page`, `surface.card`, `text.default`, `text.muted`, `interactive.primary`, `status.success`</div>
+            <div><strong>Template strategy:</strong> keep the shell fixed and compose account-specific content blocks underneath.</div>
+            <div><strong>Reference notes:</strong> see `PORTAL_DESIGN_SYSTEM.md` for the full component inventory.</div>
+          </div>
+        </section>
+      </div>
     </main>
   </body>
 </html>
